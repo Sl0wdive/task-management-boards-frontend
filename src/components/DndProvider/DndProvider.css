@@ -1,0 +1,12 @@
+.dnd-context {
+  position: relative;
+}
+
+.dnd-kit-drag-overlay {
+  z-index: 1000;
+}
+
+.dnd-kit-drag-overlay .card {
+  transform: rotate(5deg);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.3);
+}

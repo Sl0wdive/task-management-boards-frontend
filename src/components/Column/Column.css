@@ -1,0 +1,89 @@
+.column {
+  background: #f8f9fa;
+  border-radius: 12px;
+  padding: 1rem;
+  min-height: 500px;
+  max-width: 350px;
+  width: 100%;
+  border: 2px dashed transparent;
+  transition: all 0.2s ease;
+}
+.column.drag-over {
+  background: #e3f2fd;
+  border-color: #2196f3;
+  transform: scale(1.02);
+}
+
+.column:hover {
+  border-color: #e1e5e9;
+}
+
+.column-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 2px solid #e1e5e9;
+}
+
+.column-header h3 {
+  margin: 0;
+  color: #333;
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+.card-count {
+  background: #667eea;
+  color: white;
+  padding: 0.25rem 0.5rem;
+  border-radius: 12px;
+  font-size: 0.8rem;
+  font-weight: 500;
+  min-width: 24px;
+  text-align: center;
+}
+
+.column-content {
+  min-height: 400px;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  overflow-y: auto;
+  flex: 1;
+}
+
+.empty-column {
+  text-align: center;
+  color: #666;
+  padding: 2rem 1rem;
+  font-style: italic;
+  background: rgba(255, 255, 255, 0.5);
+  border-radius: 8px;
+  border: 2px dashed #e1e5e9;
+}
+
+.column[data-status="To do"] .column-header h3 {
+  color: #e53e3e;
+}
+
+.column[data-status="In progress"] .column-header h3 {
+  color: #d69e2e;
+}
+
+.column[data-status="Done"] .column-header h3 {
+  color: #38a169;
+}
+
+.column[data-status="To do"] .card-count {
+  background: #e53e3e;
+}
+
+.column[data-status="In progress"] .card-count {
+  background: #d69e2e;
+}
+
+.column[data-status="Done"] .card-count {
+  background: #38a169;
+}
